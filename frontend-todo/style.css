@@ -1,0 +1,24 @@
+body {
+    font-family: sans-serif;
+    background-color: #a3c4f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+
+.container {
+    width: 500px;
+    min-height: 500px;
+    background-color: white;
+    margin-top: 100px;
+    border-radius: 15px;
+    padding: 20px;
+    transition: background-color 0.3s;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
