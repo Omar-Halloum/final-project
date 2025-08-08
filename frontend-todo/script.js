@@ -2,6 +2,13 @@ const toggleModeBtn = document.getElementById("toggle-mode-btn");
 const taskInput = document.getElementById("input-task");
 const taskList = document.getElementById("task-list");
 
+const editPopup = document.querySelector(".edit-popup");
+const editInput = document.getElementById("edit-input");
+const saveEditBtn = document.getElementById("save-edit-btn");
+const cancelEditBtn = document.getElementById("cancel-edit-btn");
+
+let taskToEdit = null;
+
 function toggleModeBtnClick() {
     if (document.body.classList.contains("light-mode")) {
         document.body.classList.remove("light-mode");
@@ -73,4 +80,22 @@ function createTaskElement(taskText) {
     li.appendChild(deleteBtn);
 
     taskList.appendChild(li);
+}
+
+function openEditPopup(taskElement) {
+    taskToEdit = taskElement;
+    editInput.value = taskElement.textContent;
+    editPopup.style.display = "flex";
+}
+
+function closeEditPopup() {
+    editPopup.style.display = "none";
+}
+
+function saveEdit() {
+    const updatedText = editInput.value.trim();
+    if (updatedText && taskToEdit) {
+        taskToEdit.textContent = updatedText;
+        closeEditPopup();
+    }
 }

@@ -8,7 +8,7 @@
         <link rel="stylesheet" href="style.css" />
     </head>
 
-    <body>
+    <body class="light-mode">
         <div class="container">
             <header>
                 <h1>TO-DO LIST</h1>
@@ -42,6 +42,21 @@
             </div>
 
             <ul id="task-list"></ul>
+        </div>
+
+        <div class="edit-popup">
+            <div class="edit-box">
+                <h3>Edit Task</h3>
+                <input type="text" id="edit-input" />
+                <div class="popup-buttons">
+                    <button id="save-edit-btn" onclick="saveEdit()">
+                        Save
+                    </button>
+                    <button id="cancel-edit-btn" onclick="closeEditPopup()">
+                        Cancel
+                    </button>
+                </div>
+            </div>
         </div>
 
         <script src="script.js"></script>
