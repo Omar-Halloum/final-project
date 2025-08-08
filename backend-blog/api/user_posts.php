@@ -7,7 +7,7 @@ $data = json_decode(file_get_contents("php://input"), true);
 
 if (!isset($data["user_id"])) {
     http_response_code(500);
-    echo json_encode(["status" => "error", "message" => "Id is required"]);
+    echo json_encode(["status" => "error", "message" => "User id is required"]);
     exit;
 }
 
