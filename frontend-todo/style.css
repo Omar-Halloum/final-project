@@ -22,3 +22,33 @@ header {
     justify-content: space-between;
     align-items: center;
 }
+
+#toggle-mode-btn {
+    background: #7d5fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.input-task-section {
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+}
+
+#input-task {
+    width: 80%;
+    height: 40px;
+    font-size: 16px;
+    border-radius: 6px;
+}
+
+#add-btn {
+    padding: 10px 16px;
+    background-color: #7d5fff;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
